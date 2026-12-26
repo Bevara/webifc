@@ -1,11 +1,11 @@
 {
     "name": "webifc",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "IFC building model decoder (ISO 16739)",
     "filters": [
         "ifcdec"
     ],
-    "help": "This filter reads building models of IFC 2x3, IFC4 and IFC4x3 (ISO 16739, STEP files): walls, slabs, beams, doors, pipes, bridges... with their openings cut out and their colours. It gives a binary glTF file, that mesh3d draws as a picture or as an interactive scene: name both.",
+    "help": "This filter reads building models of IFC 2x3, IFC4 and IFC4x3 (ISO 16739, STEP files): walls, slabs, beams, doors, pipes, bridges... with their openings cut out and their colours. It gives a binary glTF file, that meshgltf reads and mesh3d draws as a picture or as an interactive scene: name the three.",
     "support": [
         "image"
     ],
@@ -25,7 +25,8 @@
         "ifc": "img"
     },
     "dependencies": {
-        "bevara:mesh3d": "^1.5.2"
+        "bevara:meshgltf": "^1.0.0",
+        "bevara:mesh3d": "^1.7.0"
     },
     "using": [
         "mm_solver_minimal_1.0.1",

@@ -1,11 +1,11 @@
 # webifc
-This filter reads building models of IFC (ISO 16739) and gives them as binary glTF files that the mesh3d filter draws.
+This filter reads building models of IFC (ISO 16739) and gives them as binary glTF files, that the meshgltf filter reads and mesh3d draws.
 
 ## How to use it
 
-Name both filters: `with="webifc_1;mesh3d_1"`. In an image the model is drawn from a
+Name the three filters: `with="webifc_1;meshgltf_1;mesh3d_1"`. In an image the model is drawn from a
 fixed point of view; in an interactive canvas it is a scene that is turned by hand,
-which takes a full solver and mesh3d 1.5.2 or later.
+which takes a full solver and mesh3d 1.7.0 or later.
 
 ## What is read
 
