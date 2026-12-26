@@ -1,0 +1,55 @@
+{
+    "name": "webifc",
+    "version": "1.0.0",
+    "description": "IFC building model decoder (ISO 16739)",
+    "filters": [
+        "ifcdec"
+    ],
+    "help": "This filter reads building models of IFC 2x3, IFC4 and IFC4x3 (ISO 16739, STEP files): walls, slabs, beams, doors, pipes, bridges... with their openings cut out and their colours. It gives a binary glTF file, that mesh3d draws as a picture or as an interactive scene: name both.",
+    "support": [
+        "image"
+    ],
+    "sources": "https://codeload.github.com/Bevara/webifc/zip/refs/heads/main",
+    "projects": [
+        "gpac",
+        "web-ifc",
+        "manifold"
+    ],
+    "filter_source": {
+        "ifcdec": "dec_ifc.c"
+    },
+    "Format": [
+        "IFC"
+    ],
+    "extension": {
+        "ifc": "img"
+    },
+    "dependencies": {
+        "bevara:mesh3d": "^1.5.2"
+    },
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_minimal_1.0.8",
+        "mm_solver_minimal_1.0.9",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9",
+        "mm_solver_1.0.10",
+        "mm_solver_1.0.11",
+        "mm_solver_1.0.14",
+        "mm_solver_1.0.15",
+        "mm_solver_1.0.17",
+        "mm_solver_1.0.18"
+    ],
+    "patents": {
+        "status": "royalty-free",
+        "note": "IFC (ISO 16739) is an open standard of buildingSMART: buildingSMART publishes it free of charge, and no patent is known to apply",
+        "checked": "2026-12-26"
+    }
+}
